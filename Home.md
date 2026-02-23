@@ -24,6 +24,8 @@ project/
 ├── main.py            # Main bot script (includes lock/unlock commands)
 ├── commands/          # Command modules
 │   └── refresh_server.py
+│   └── lock.py
+│   └── unlock.py
 ├── embed/             # Embed handler modules
 │   ├── Attachments.py
 │   ├── Instagram.py
