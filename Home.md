@@ -110,7 +110,10 @@ On startup, the bot will:
 
 ## 🔁 Slash Commands
 
-### `/refresh_server`
+
+### Current command:
+
+ `/refresh_server`
 
 Scans all text channels and embeds any previously missed messages.
 
