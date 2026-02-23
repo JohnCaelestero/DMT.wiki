@@ -112,11 +112,11 @@ On startup, the bot will:
 
 ## 🔁 Slash Commands
 
+Current commands:
 
-### Current command:
-
- `/refresh_server`
-
+`/refresh_server` - Refreshes the entire server for unembedded media.
+`/lock channel: ` - Locks a channel.
+`/unlock channel: ` - Unlocks a channel.
 Scans all text channels and embeds any previously missed messages.
 
 > Requires permissions to read message history and manage messages.
