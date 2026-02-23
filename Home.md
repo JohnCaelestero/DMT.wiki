@@ -114,9 +114,9 @@ On startup, the bot will:
 
 Current commands:
 
-`/refresh_server` - Refreshes the entire server for unembedded media.
-`/lock channel: ` - Locks a channel.
-`/unlock channel: ` - Unlocks a channel.
+`/refresh_server` - Refreshes the entire server for unembedded media. \n
+`/lock channel: ` - Locks a channel. \n
+`/unlock channel: ` - Unlocks a channel. \n
 Scans all text channels and embeds any previously missed messages.
 
 > Requires permissions to read message history and manage messages.
